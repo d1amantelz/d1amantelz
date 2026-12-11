@@ -1,6 +1,6 @@
 <!-- Animated Wave Header -->
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:1a1b27,50:7aa2f7,100:bb9af7&height=210&section=header&text=d1amantelz&fontSize=56&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=C11%20Systems%20%E2%80%A2%20Digital%20%26%20Analog%20Electronics%20%E2%80%A2%20Linux&descAlignY=60&descSize=16" width="100%" />
+  <img src="./assets/header.svg" width="100%" alt="d1amantelz header" />
 </p>
 
 <!-- Animated Typing SVG -->
@@ -27,12 +27,7 @@
 ### Featured Projects
 
 <p align="center">
-  <a href="https://github.com/d1amantelz/c-journey">
-    <img src="https://github-readme-stats.vercel.app/api/pin/?username=d1amantelz&repo=c-journey&theme=tokyonight&hide_border=true&bg_color=1a1b27" alt="c-journey" />
-  </a>
-  <a href="https://github.com/d1amantelz/electronics-lab">
-    <img src="https://github-readme-stats.vercel.app/api/pin/?username=d1amantelz&repo=electronics-lab&theme=tokyonight&hide_border=true&bg_color=1a1b27" alt="electronics-lab" />
-  </a>
+  <img src="./assets/cards.svg" width="100%" alt="Featured Projects" />
 </p>
 
 | Project | Highlights |
@@ -42,30 +37,17 @@
 
 ---
 
-### GitHub Stats & Streak
+### GitHub Streak & Contribution Snake
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=d1amantelz&show_icons=true&theme=tokyonight&hide_border=true&bg_color=1a1b27" height="175" alt="GitHub Stats" />
-  <img src="https://streak-stats.demolab.com?user=d1amantelz&theme=tokyonight&hide_border=true&background=1a1b27" height="175" alt="GitHub Streak" />
+  <img src="https://streak-stats.demolab.com?user=d1amantelz&theme=tokyonight&hide_border=true&background=1a1b27" height="185" alt="GitHub Streak" />
 </p>
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=d1amantelz&layout=compact&theme=tokyonight&hide_border=true&bg_color=1a1b27" alt="Top Languages" />
-</p>
-
-### Contribution Activity
-
-<p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=d1amantelz&theme=tokyo-night&hide_border=true&bg_color=1a1b27&area=true" width="100%" alt="Activity Graph" />
-</p>
-
-### Contribution Snake
-
-<p align="center">
-  <img src="https://raw.githubusercontent.com/d1amantelz/d1amantelz/output/dist/github-contribution-grid-snake-dark.svg" width="100%" alt="Contribution snake" />
+  <img src="https://raw.githubusercontent.com/d1amantelz/d1amantelz/output/github-contribution-grid-snake-dark.svg" width="100%" alt="Contribution snake" />
 </p>
 
 <!-- Animated Wave Footer -->
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:1a1b27,50:7aa2f7,100:bb9af7&height=110&section=footer" width="100%" />
+  <img src="./assets/footer.svg" width="100%" alt="d1amantelz footer" />
 </p>

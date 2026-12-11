@@ -1,0 +1,25 @@
+<svg viewBox="0 0 1200 100" width="1200" height="100" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="fBg" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#1a1b27"/>
+      <stop offset="50%" stop-color="#24283b"/>
+      <stop offset="100%" stop-color="#1a1b27"/>
+    </linearGradient>
+    <linearGradient id="fWave" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#7aa2f7" stop-opacity="0.35"/>
+      <stop offset="50%" stop-color="#bb9af7" stop-opacity="0.45"/>
+      <stop offset="100%" stop-color="#7dcfff" stop-opacity="0.35"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="100" rx="14" fill="url(#fBg)"/>
+  <path fill="url(#fWave)">
+    <animate attributeName="d" dur="7s" repeatCount="indefinite" values="
+      M0,35 C260,65 520,10 820,45 C1000,65 1120,25 1200,40 L1200,100 L0,100 Z;
+      M0,45 C280,15 540,65 840,30 C1020,15 1120,55 1200,35 L1200,100 L0,100 Z;
+      M0,35 C260,65 520,10 820,45 C1000,65 1120,25 1200,40 L1200,100 L0,100 Z
+    "/>
+  </path>
+  <text x="600" y="68" text-anchor="middle" font-family="'JetBrains Mono', monospace" font-size="13" fill="#9aa5ce">
+    Stop Starting, Start Finishing • Built with Paper-First &amp; Kaizen
+  </text>
+</svg>
