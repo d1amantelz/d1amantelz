@@ -27,21 +27,24 @@
 ### Featured Projects
 
 <p align="center">
-  <img src="./assets/cards.svg" width="100%" alt="Featured Projects" />
+  <a href="https://github.com/d1amantelz/c-journey">
+    <img src="./assets/card-c-journey.svg" width="49%" alt="c-journey" />
+  </a>
+  <a href="https://github.com/d1amantelz/electronics-lab">
+    <img src="./assets/card-electronics-lab.svg" width="49%" alt="electronics-lab" />
+  </a>
 </p>
-
-| Project | Highlights |
-| :--- | :--- |
-| **[`c-journey`](https://github.com/d1amantelz/c-journey)** | Data structures & algorithms from scratch in `C11`: linked lists, undo/redo history, ring buffers, binary max-heap, RPN expression parser (`-Wall -Wextra -Werror`, `ASan + UBSan` clean) |
-| **[`electronics-lab`](https://github.com/d1amantelz/electronics-lab)** | 15+ hardware builds on `MB-102`: `4-bit ALU` (`74HC283 + 74HC86`), `74HC595` shift registers, `NE555` PWM, `LM358N` Schmitt-trigger comparator + relay driver, verified with `Saleae Logic 2` & `DT9205A` |
 
 ---
 
-### GitHub Streak & Contribution Snake
+### Streak & Workbench
 
 <p align="center">
-  <img src="https://streak-stats.demolab.com?user=d1amantelz&theme=tokyonight&hide_border=true&background=1a1b27" height="185" alt="GitHub Streak" />
+  <img src="https://streak-stats.demolab.com?user=d1amantelz&theme=tokyonight&hide_border=true&background=1a1b27" width="49%" alt="GitHub Streak" />
+  <img src="./assets/workbench.svg" width="49%" alt="Engineering Workbench" />
 </p>
+
+### Contribution Snake
 
 <p align="center">
   <img src="https://raw.githubusercontent.com/d1amantelz/d1amantelz/output/github-contribution-grid-snake-dark.svg" width="100%" alt="Contribution snake" />
