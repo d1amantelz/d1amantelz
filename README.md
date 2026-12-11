@@ -36,7 +36,7 @@
 ### Streak & Metrics
 
 <p align="center">
-  <img src="https://streak-stats.demolab.com?user=d1amantelz&theme=tokyonight&hide_border=true&background=1a1b27" width="48%" alt="GitHub Streak" />&nbsp;<img src="./assets/workbench.svg" width="48%" alt="Engineering Metrics" />
+  <img src="https://streak-stats.demolab.com?user=d1amantelz&theme=tokyonight&hide_border=true&background=1a1b27" width="48%" alt="GitHub Streak" />&nbsp;<img src="./assets/metrics.svg" width="48%" alt="Engineering Metrics" />
 </p>
 
 ### Signal Capture
@@ -47,5 +47,5 @@
 
 <!-- Animated Wave Footer -->
 <p align="center">
-  <img src="./assets/footer.svg" width="100%" alt="d1amantelz footer" />
+  <img src="./assets/footer-neon.svg" width="100%" alt="d1amantelz footer" />
 </p>
