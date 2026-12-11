@@ -22,8 +22,6 @@
   <img src="https://img.shields.io/badge/Obsidian-7C3AED?style=for-the-badge&logo=obsidian&logoColor=white" />
 </p>
 
----
-
 ### Featured Projects
 
 <p align="center">
@@ -35,19 +33,17 @@
   </a>
 </p>
 
----
-
-### Streak & Workbench
+### Streak & Metrics
 
 <p align="center">
   <img src="https://streak-stats.demolab.com?user=d1amantelz&theme=tokyonight&hide_border=true&background=1a1b27" width="49%" alt="GitHub Streak" />
-  <img src="./assets/workbench.svg" width="49%" alt="Engineering Workbench" />
+  <img src="./assets/workbench.svg" width="49%" alt="Engineering Metrics" />
 </p>
 
-### Contribution Snake
+### Signal Capture
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/d1amantelz/d1amantelz/output/github-contribution-grid-snake-dark.svg" width="100%" alt="Contribution snake" />
+  <img src="./assets/logic-wave.svg" width="100%" alt="Logic Analyzer Waveform" />
 </p>
 
 <!-- Animated Wave Footer -->
