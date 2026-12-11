@@ -1,0 +1,76 @@
+<svg viewBox="0 0 1200 220" width="1200" height="220" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <clipPath id="headerClip">
+      <rect width="1200" height="220" rx="16"/>
+    </clipPath>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0f111a"/>
+      <stop offset="50%" stop-color="#1a1b27"/>
+      <stop offset="100%" stop-color="#24283b"/>
+    </linearGradient>
+    <linearGradient id="accentGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#7aa2f7"/>
+      <stop offset="50%" stop-color="#bb9af7"/>
+      <stop offset="100%" stop-color="#7dcfff"/>
+    </linearGradient>
+    <linearGradient id="waveGrad1" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#7aa2f7" stop-opacity="0.22"/>
+      <stop offset="50%" stop-color="#bb9af7" stop-opacity="0.28"/>
+      <stop offset="100%" stop-color="#7dcfff" stop-opacity="0.22"/>
+    </linearGradient>
+    <linearGradient id="waveGrad2" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#7dcfff" stop-opacity="0.14"/>
+      <stop offset="100%" stop-color="#7aa2f7" stop-opacity="0.18"/>
+    </linearGradient>
+  </defs>
+
+  <g clip-path="url(#headerClip)">
+    <rect width="1200" height="220" fill="url(#bgGrad)"/>
+
+    <!-- Subtle circuit grid -->
+    <g stroke="#292e42" stroke-width="1" opacity="0.55">
+      <path d="M 60 0 V 220 M 180 0 V 220 M 300 0 V 220 M 900 0 V 220 M 1020 0 V 220 M 1140 0 V 220"/>
+      <path d="M 0 55 H 1200 M 0 110 H 1200 M 0 165 H 1200"/>
+    </g>
+
+    <!-- Animated circuit pulse nodes -->
+    <g fill="none" stroke="#7aa2f7" stroke-width="1.5" opacity="0.5">
+      <polyline points="40,55 120,55 150,85 240,85"/>
+      <polyline points="1160,165 1070,165 1040,135 950,135"/>
+    </g>
+    <circle cx="240" cy="85" r="4" fill="#7dcfff">
+      <animate attributeName="opacity" values="0.3;1;0.3" dur="2.4s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="950" cy="135" r="4" fill="#bb9af7">
+      <animate attributeName="opacity" values="1;0.3;1" dur="2.4s" repeatCount="indefinite"/>
+    </circle>
+
+    <!-- Animated waves at bottom -->
+    <path fill="url(#waveGrad1)">
+      <animate attributeName="d" dur="8s" repeatCount="indefinite" values="
+        M0,170 C240,140 420,200 660,170 C900,140 1060,190 1200,165 L1200,220 L0,220 Z;
+        M0,165 C220,195 440,140 680,175 C920,205 1080,145 1200,175 L1200,220 L0,220 Z;
+        M0,170 C240,140 420,200 660,170 C900,140 1060,190 1200,165 L1200,220 L0,220 Z
+      "/>
+    </path>
+    <path fill="url(#waveGrad2)">
+      <animate attributeName="d" dur="6s" repeatCount="indefinite" values="
+        M0,185 C300,205 540,150 820,185 C1000,205 1120,165 1200,180 L1200,220 L0,220 Z;
+        M0,180 C280,155 560,205 840,170 C1020,150 1120,195 1200,175 L1200,220 L0,220 Z;
+        M0,185 C300,205 540,150 820,185 C1000,205 1120,165 1200,180 L1200,220 L0,220 Z
+      "/>
+    </path>
+
+    <!-- Main Title -->
+    <text x="600" y="102" text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="56" font-weight="700" letter-spacing="-1.5" fill="#c0caf5">
+      d1amantelz
+    </text>
+    <rect x="460" y="116" width="280" height="3" rx="1.5" fill="url(#accentGrad)">
+      <animate attributeName="width" values="180;280;180" dur="4s" repeatCount="indefinite"/>
+      <animate attributeName="x" values="510;460;510" dur="4s" repeatCount="indefinite"/>
+    </rect>
+    <text x="600" y="148" text-anchor="middle" font-family="'JetBrains Mono', ui-monospace, Consolas, monospace" font-size="16" font-weight="500" fill="#9aa5ce">
+      C11 Systems  •  Digital &amp; Analog Electronics  •  Linux CLI
+    </text>
+  </g>
+</svg>

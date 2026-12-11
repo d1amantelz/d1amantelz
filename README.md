@@ -1,6 +1,6 @@
 <!-- Animated Wave Header -->
 <p align="center">
-  <img src="./assets/header.svg" width="100%" alt="d1amantelz header" />
+  <img src="./assets/header-hero.svg" width="100%" alt="d1amantelz header" />
 </p>
 
 <!-- Animated Typing SVG -->
@@ -47,5 +47,5 @@
 
 <!-- Animated Wave Footer -->
 <p align="center">
-  <img src="./assets/footer-neon.svg" width="100%" alt="d1amantelz footer" />
+  <img src="./assets/footer-pcb.svg" width="100%" alt="d1amantelz footer" />
 </p>
