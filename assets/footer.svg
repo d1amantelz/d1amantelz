@@ -1,25 +1,77 @@
-<svg viewBox="0 0 1200 100" width="1200" height="100" xmlns="http://www.w3.org/2000/svg">
+<svg viewBox="0 0 1200 150" width="1200" height="150" xmlns="http://www.w3.org/2000/svg">
   <defs>
-    <linearGradient id="fBg" x1="0%" y1="0%" x2="100%" y2="0%">
-      <stop offset="0%" stop-color="#1a1b27"/>
-      <stop offset="50%" stop-color="#24283b"/>
-      <stop offset="100%" stop-color="#1a1b27"/>
+    <linearGradient id="fBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0f111a"/>
+      <stop offset="50%" stop-color="#1a1b27"/>
+      <stop offset="100%" stop-color="#16161e"/>
     </linearGradient>
-    <linearGradient id="fWave" x1="0%" y1="0%" x2="100%" y2="0%">
-      <stop offset="0%" stop-color="#7aa2f7" stop-opacity="0.35"/>
-      <stop offset="50%" stop-color="#bb9af7" stop-opacity="0.45"/>
-      <stop offset="100%" stop-color="#7dcfff" stop-opacity="0.35"/>
+    <linearGradient id="neonStroke1" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#7aa2f7"/>
+      <stop offset="50%" stop-color="#bb9af7"/>
+      <stop offset="100%" stop-color="#7dcfff"/>
+    </linearGradient>
+    <linearGradient id="neonFill1" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#7aa2f7" stop-opacity="0.32"/>
+      <stop offset="100%" stop-color="#1a1b27" stop-opacity="0.02"/>
+    </linearGradient>
+    <linearGradient id="neonFill2" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#bb9af7" stop-opacity="0.26"/>
+      <stop offset="100%" stop-color="#1a1b27" stop-opacity="0.02"/>
     </linearGradient>
   </defs>
-  <rect width="1200" height="100" rx="14" fill="url(#fBg)"/>
-  <path fill="url(#fWave)">
-    <animate attributeName="d" dur="7s" repeatCount="indefinite" values="
-      M0,35 C260,65 520,10 820,45 C1000,65 1120,25 1200,40 L1200,100 L0,100 Z;
-      M0,45 C280,15 540,65 840,30 C1020,15 1120,55 1200,35 L1200,100 L0,100 Z;
-      M0,35 C260,65 520,10 820,45 C1000,65 1120,25 1200,40 L1200,100 L0,100 Z
+
+  <rect width="1200" height="150" rx="14" fill="url(#fBg)"/>
+
+  <!-- Subtle PCB traces -->
+  <g stroke="#292e42" stroke-width="1.2" fill="none" opacity="0.7">
+    <polyline points="30,30 130,30 160,55 260,55"/>
+    <polyline points="1170,30 1070,30 1040,55 940,55"/>
+  </g>
+  <circle cx="260" cy="55" r="3.5" fill="#7dcfff">
+    <animate attributeName="opacity" values="0.25;1;0.25" dur="2.2s" repeatCount="indefinite"/>
+  </circle>
+  <circle cx="940" cy="55" r="3.5" fill="#bb9af7">
+    <animate attributeName="opacity" values="1;0.25;1" dur="2.2s" repeatCount="indefinite"/>
+  </circle>
+
+  <!-- Sweeping Wave 1 (fill + glowing neon crest) -->
+  <path fill="url(#neonFill1)">
+    <animate attributeName="d" dur="8s" repeatCount="indefinite" values="
+      M0,105 C200,45 400,135 600,85 C800,35 1000,130 1200,75 L1200,150 L0,150 Z;
+      M0,80 C220,135 420,45 620,95 C820,140 1020,45 1200,95 L1200,150 L0,150 Z;
+      M0,105 C200,45 400,135 600,85 C800,35 1000,130 1200,75 L1200,150 L0,150 Z
     "/>
   </path>
-  <text x="600" y="68" text-anchor="middle" font-family="'JetBrains Mono', monospace" font-size="13" fill="#9aa5ce">
-    Stop Starting, Start Finishing • Built with Paper-First &amp; Kaizen
+  <path fill="none" stroke="url(#neonStroke1)" stroke-width="2" opacity="0.85">
+    <animate attributeName="d" dur="8s" repeatCount="indefinite" values="
+      M0,105 C200,45 400,135 600,85 C800,35 1000,130 1200,75;
+      M0,80 C220,135 420,45 620,95 C820,140 1020,45 1200,95;
+      M0,105 C200,45 400,135 600,85 C800,35 1000,130 1200,75
+    "/>
+  </path>
+
+  <!-- Sweeping Wave 2 (counter-phase) -->
+  <path fill="url(#neonFill2)">
+    <animate attributeName="d" dur="6s" repeatCount="indefinite" values="
+      M0,90 C260,140 480,50 740,105 C960,145 1100,60 1200,105 L1200,150 L0,150 Z;
+      M0,115 C240,60 480,140 740,80 C960,40 1100,135 1200,85 L1200,150 L0,150 Z;
+      M0,90 C260,140 480,50 740,105 C960,145 1100,60 1200,105 L1200,150 L0,150 Z
+    "/>
+  </path>
+  <path fill="none" stroke="#7dcfff" stroke-width="1.4" opacity="0.55">
+    <animate attributeName="d" dur="6s" repeatCount="indefinite" values="
+      M0,90 C260,140 480,50 740,105 C960,145 1100,60 1200,105;
+      M0,115 C240,60 480,140 740,80 C960,40 1100,135 1200,85;
+      M0,90 C260,140 480,50 740,105 C960,145 1100,60 1200,105
+    "/>
+  </path>
+
+  <!-- Center Terminal Motto Pill -->
+  <rect x="330" y="34" width="540" height="38" rx="19" fill="#16161e" stroke="#292e42" stroke-width="1.2" opacity="0.95"/>
+  <circle cx="354" cy="53" r="4.5" fill="#9ece6a">
+    <animate attributeName="opacity" values="0.4;1;0.4" dur="1.8s" repeatCount="indefinite"/>
+  </circle>
+  <text x="600" y="58" text-anchor="middle" font-family="'JetBrains Mono', ui-monospace, Consolas, monospace" font-size="13.5" font-weight="500" fill="#c0caf5">
+    Stop Starting, Start Finishing  •  Paper-First &amp; Kaizen
   </text>
 </svg>
