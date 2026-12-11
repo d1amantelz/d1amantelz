@@ -36,7 +36,7 @@
 ### Streak & Metrics
 
 <p align="center">
-  <img src="https://streak-stats.demolab.com?user=d1amantelz&theme=tokyonight&hide_border=true&background=1a1b27" width="48%" alt="GitHub Streak" />&nbsp;<img src="./assets/metrics.svg" width="48%" alt="Engineering Metrics" />
+  <img src="https://streak-stats.demolab.com?user=d1amantelz&theme=tokyonight&hide_border=true&background=1a1b27&stroke=1a1b27&border_radius=14&ring=bb9af7&fire=f7768e&currStreakLabel=bb9af7&dates=565f89" width="48%" alt="GitHub Streak" />&nbsp;<img src="./assets/metrics-bento.svg" width="48%" alt="Engineering Bento Telemetry" />
 </p>
 
 ### Signal Capture
