@@ -14,7 +14,7 @@
 <p align="center">
   <img src="https://img.shields.io/badge/C11-00599C?style=for-the-badge&logo=c&logoColor=white" />
   <img src="https://img.shields.io/badge/GNU_Bash-4EAA25?style=for-the-badge&logo=gnubash&logoColor=white" />
-  <img src="https://img.shields.io/badge/CachyOS-1793D1?style=for-the-badge&logo=archlinux&logoColor=white" />
+  <img src="https://img.shields.io/badge/CachyOS-00AA88?style=for-the-badge&logo=cachyos&logoColor=white" />
   <img src="https://img.shields.io/badge/Hyprland-58E1FF?style=for-the-badge&logo=hyprland&logoColor=black" />
   <img src="https://img.shields.io/badge/GCC-ASan%20%2B%20UBSan-bb9af7?style=for-the-badge&logo=gnu&logoColor=white" />
   <img src="https://img.shields.io/badge/Electronics-LM358N%20%7C%2074HC-f7768e?style=for-the-badge&logo=espressif&logoColor=white" />
