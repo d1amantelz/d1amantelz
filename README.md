@@ -16,6 +16,7 @@
   <img src="https://img.shields.io/badge/GNU_Bash-4EAA25?style=for-the-badge&logo=gnubash&logoColor=white" />
   <img src="https://img.shields.io/badge/CachyOS-00AA88?style=for-the-badge&logo=cachyos&logoColor=white" />
   <img src="https://img.shields.io/badge/Hyprland-58E1FF?style=for-the-badge&logo=hyprland&logoColor=black" />
+  <a href="https://github.com/ilyamiro/serpantinum"><img src="https://img.shields.io/badge/Serpantinum-2CB67D?style=for-the-badge&logo=qt&logoColor=white" /></a>
   <img src="https://img.shields.io/badge/GCC-ASan%20%2B%20UBSan-bb9af7?style=for-the-badge&logo=gnu&logoColor=white" />
   <img src="https://img.shields.io/badge/Electronics-LM358N%20%7C%2074HC-f7768e?style=for-the-badge&logo=espressif&logoColor=white" />
   <img src="https://img.shields.io/badge/Antigravity-7AA2F7?style=for-the-badge&logo=googlegemini&logoColor=white" />
